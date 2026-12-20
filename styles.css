@@ -6,7 +6,7 @@
   --muted: #747970;
   --accent: #78866a;
   --accent-dark: #59684f;
-  --line: #d8dbd0;
+  --line: #bdc5b4;
   --wind-opacity: 0.9;
   --font: 'DM Sans', system-ui, sans-serif;
   --display: 'Manrope', 'DM Sans', system-ui, sans-serif;
@@ -182,7 +182,7 @@ h3 {
   min-height: 590px;
   padding: 54px 24px 76px;
   place-items: center;
-  border-top: 1px solid rgba(226, 226, 217, 0.55);
+  border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   background: radial-gradient(ellipse at 50% 42%, #fbfaf6 0%, #f4f3ee 65%);
   text-align: center;
@@ -197,7 +197,7 @@ h3 {
   height: 142px;
   margin: 0 auto 25px;
   padding: 5px;
-  border: 1px solid #cbd1c2;
+  border: 1px solid var(--line);
   border-radius: 50%;
   background: var(--surface);
 }
@@ -328,7 +328,7 @@ h3 {
 
 .skills span {
   padding: 7px 13px;
-  border: 1px solid #dfe2d8;
+  border: 1px solid var(--line);
   border-radius: 999px;
   background: rgba(251, 250, 246, 0.65);
   color: #596252;
@@ -459,7 +459,7 @@ h3 {
   align-items: center;
   justify-content: space-between;
   gap: 35px;
-  margin: 0 auto 90px;
+  margin: 24px auto 90px;
   padding: 54px 60px;
   border: 1px solid var(--line);
   border-radius: 15px;
